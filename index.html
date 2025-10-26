@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode DOM in React</title>
+</head>
+
+<body>
+    <!-- 
+    step 1: index.css = @custom-variant dark (&:where(.dark, .dark *));
+    step 2: page.jsx (jetar under e shb layouts thake) = const [dark, setDark] = useState(false);
+
+                        <div className={dark ? "dark" : ""}>
+                            <button
+                                onClick={() => setDark(!dark)}
+                                className={`relative w-24 h-12 rounded-full transition-colors duration-500{
+                                dark ? "bg-gray-200" : "bg-gray-800"
+                                }`}>
+                                <span
+                                    className={`absolute top-1 left-1 w-10 h-10 bg-white rounded-full flex items-center justify-center text-xl transition-all duration-500 ${
+                                dark ? "translate-x-12" : "translate-x-0"
+                                }`}>
+                                {dark ? "🌑" : "☀️"}
+                                </span>
+                            </button>
+                        </div>
+    step 3: use every element prefix = dark:                     
+    -->
+</body>
+
+</html>
